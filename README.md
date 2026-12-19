@@ -109,6 +109,10 @@ The variants disable boundary embeddings, disable orientation embeddings or
 use ordinary graph walks. Each uses level-zero SGNS supervision and writes
 to a separate checkpoint directory.
 
+## Acknowledgments
+
+OpenAI Codex and Anthropic Claude assisted with code development, writing, and editing.
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
